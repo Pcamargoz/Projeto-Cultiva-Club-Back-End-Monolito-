@@ -3,8 +3,8 @@
 Frontend da plataforma **NeoEnergy**, SaaS de gestão inteligente residencial cobrindo energia
 solar, irrigação, qualidade do solo e automações.
 
-> **Status:** fundação (Agent 1) entregue. Telas internas (dashboard, gráficos, dispositivos,
-> configurações) serão construídas pelos Agents 2 e 3.
+> **Status:** todas as 9 telas do mockup entregues (fundação + dados ambientais + operacionais).
+> Camada de dados ainda usa constantes inline em cada página — backend real é o próximo passo.
 
 ## Pré-requisitos
 
@@ -29,6 +29,19 @@ cp .env.example .env   # opcional — só precisa quando o backend real existir
 | `npm run lint` | Lint do código com ESLint |
 | `npm run typecheck` | Type-check isolado (`tsc --noEmit`) |
 | `npm run format` | Roda Prettier em `src/` |
+
+## Variáveis de ambiente
+
+Copie `.env.example` para `.env` e ajuste conforme o ambiente. Variáveis suportadas:
+
+| Variável | Descrição | Default |
+|---|---|---|
+| `VITE_API_BASE_URL` | Base URL do backend que vai substituir as constantes inline em cada página. | `http://localhost:8080/api` |
+
+Hoje os dados visuais são **constantes inline** dentro de cada página (`Dispositivos.tsx`,
+`Historico.tsx`, `Configuracoes.tsx`, etc.). Quando o backend estiver disponível, basta
+trocar a constante por `useEffect` + `fetch(\`${import.meta.env.VITE_API_BASE_URL}/...\`)` —
+o restante do componente (layout, estados de loading visual, ações) continua igual.
 
 ## Fluxo manual de verificação
 
@@ -82,6 +95,20 @@ src/
 | **1 — Fundação** (este) | Scaffold + design system + Landing + Login/Cadastro + auth mock |
 | **2 — Dados ambientais** | AppShell, Dashboard, Energia Solar, Irrigação, Solo + gráficos |
 | **3 — Operacional + HTTP** | Dispositivos, Histórico, Configurações + camada HTTP real |
+
+## Próximos passos (backend)
+
+A camada visual está fechada. Falta o backend cobrir:
+
+- **Auth real:** login, cadastro, refresh — hoje `authService.ts` mocka tudo via localStorage.
+- **Dispositivos:** listar (`GET /devices`), pareamento (`POST /devices`), filtros por status.
+- **Histórico:** stream de eventos por dispositivo/período (`GET /history?device=&period=`),
+  alertas (`GET /alerts`).
+- **Configurações:** perfil (`GET/PUT /me`), preferências (e-mail, push), troca de plano.
+- **Dashboard / Solar / Irrigação / Solo:** todas as séries temporais (geração, consumo,
+  umidade etc.) e KPIs do dia. Cada página tem uma constante `*_DATA` no topo que é a
+  *shape* esperada da resposta.
+- **Automações:** página é placeholder “Em breve” até o backend definir o motor de regras.
 
 ## Convenções
 
