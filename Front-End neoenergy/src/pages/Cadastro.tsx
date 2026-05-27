@@ -1,11 +1,10 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { motion } from 'framer-motion';
-import { ArrowLeft, Check, Sparkles } from 'lucide-react';
-import { Button } from '@/components/ui/Button';
+import { ArrowLeft } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { Switch } from '@/components/ui/Switch';
+import { PlanCard } from '@/components/domain/PlanCard';
 import { useAuth } from '@/hooks/useAuth';
 import { cn } from '@/lib/cn';
 import { AuthVisual } from './_authVisual';
@@ -147,15 +146,25 @@ export function Cadastro() {
             </div>
 
             <div className="mt-6 grid sm:grid-cols-2 gap-4">
-              {plans.map((plan) => (
-                <PlanCard
-                  key={plan.id}
-                  plan={plan}
-                  cycle={cycle}
-                  loading={submitting === plan.id}
-                  onSelect={() => handleSelect(plan.id)}
-                />
-              ))}
+              {plans.map((plan) => {
+                const price = cycle === 'mensal' ? plan.monthly : plan.yearly;
+                const featured = plan.id === 'pro';
+                return (
+                  <PlanCard
+                    key={plan.id}
+                    name={plan.name}
+                    tagline={plan.tagline}
+                    price={price === 0 ? 'R$0' : formatBRL(price)}
+                    period={price > 0 ? '/mês' : 'grátis para sempre'}
+                    features={plan.features}
+                    cta={plan.cta}
+                    featured={featured}
+                    badge={plan.badge}
+                    loading={submitting === plan.id}
+                    onSelect={() => handleSelect(plan.id)}
+                  />
+                );
+              })}
             </div>
 
             <p className="mt-6 text-center text-sm text-text-muted">
@@ -173,64 +182,3 @@ export function Cadastro() {
   );
 }
 
-interface PlanCardProps {
-  plan: Plan;
-  cycle: Cycle;
-  loading: boolean;
-  onSelect: () => void;
-}
-
-function PlanCard({ plan, cycle, loading, onSelect }: PlanCardProps) {
-  const price = cycle === 'mensal' ? plan.monthly : plan.yearly;
-  const pro = plan.id === 'pro';
-  return (
-    <motion.div
-      whileHover={{ y: -3 }}
-      transition={{ duration: 0.2 }}
-      className={cn(
-        'relative rounded-xl border p-5 flex flex-col gap-4',
-        pro
-          ? 'bg-bg-surface border-accent/40 shadow-glow'
-          : 'bg-bg-surface border-border hover:border-border-strong',
-      )}
-    >
-      {plan.badge ? (
-        <span className="absolute -top-2.5 left-5 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-accent text-[#0A0F0A] text-2xs font-semibold">
-          <Sparkles size={10} />
-          {plan.badge}
-        </span>
-      ) : null}
-
-      <div>
-        <p className="text-sm font-semibold text-text-primary">{plan.name}</p>
-        <p className="text-xs text-text-muted">{plan.tagline}</p>
-      </div>
-
-      <div>
-        <span className="display-num text-2xl text-text-primary">
-          {price === 0 ? 'R$0' : formatBRL(price)}
-        </span>
-        {price > 0 ? <span className="text-xs text-text-subtle ml-1">/mês</span> : null}
-        {price === 0 ? <p className="text-xs text-text-subtle mt-1">grátis para sempre</p> : null}
-      </div>
-
-      <ul className="flex-1 space-y-2">
-        {plan.features.map((f) => (
-          <li key={f} className="flex items-start gap-2 text-xs text-text-muted">
-            <Check size={14} className="text-accent mt-0.5 shrink-0" />
-            <span>{f}</span>
-          </li>
-        ))}
-      </ul>
-
-      <Button
-        variant={pro ? 'primary' : 'secondary'}
-        fullWidth
-        onClick={onSelect}
-        disabled={loading}
-      >
-        {loading ? 'Criando conta…' : plan.cta}
-      </Button>
-    </motion.div>
-  );
-}
