@@ -1,0 +1,1 @@
+Usado dentro das entidades originais para que a gente possa trabalhar com as roles , tokens dentro das entidades originais contendo seus próprios métodos. 

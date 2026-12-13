@@ -1,0 +1,1 @@
+O token no qual trabalhamos aqui , aonde e um token aonde a gente recebe do header do navegador que e retornado em formato json.

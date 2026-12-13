@@ -1,0 +1,4 @@
+Sobre o eureka , para que o ele server ? : o eureka server fica responsavell pela questão do balanceamento de cargas aonde o gateway entra em contato com ele para que a gente consiga mandar para ele toda a questão de chamadas para que ele consiga fazer o controle de balanceamento de carga sem que seja feita uma chamada direta no eureka
+
+
+e o gateway ? aplicação aonde direciona as chamadas por aplicações para o eureka server conseguir fazer o trabalho de loadbalancer, Lembrando também o gateway e configurado como um eureka client , Aonde a gente consegue configurar parametros , headers , request , aonde a gente consegue dizer que toda path que for chamada em tal URl vai ser direcionado para tal URL que exista dentro do loadbalancer aonde a gente diz que essa URL que estamos direcionando e um loadbalancer colocando apenas um LB na frente da URL que vamos colocar.

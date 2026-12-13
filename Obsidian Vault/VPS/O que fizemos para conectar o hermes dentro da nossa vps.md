@@ -1,0 +1,1 @@
+Demos a ele a SSH key publica gerada atraves de um terminal do sistema operacional da vps e passamos o ID publico da VPS também ! Lembrando que a SSH key privada que geramos antes de iniciar a VPS nunca deve ser compartilhada. 

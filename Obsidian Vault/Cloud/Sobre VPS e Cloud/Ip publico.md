@@ -1,0 +1,1 @@
+Ip no qual um servidor (Computador / maquina) hospeda para que diversos usuários possa acessar.

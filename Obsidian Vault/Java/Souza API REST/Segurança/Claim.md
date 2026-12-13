@@ -1,0 +1,1 @@
+O claim e criado para que a gente possa validar o token que a gente esta recebendo aonde a gente verifica se ele foi assinado com nossa chave , se ele esta expirado ou não e ai sim se ele passar por todas as verificações a gente verifica o payload dele que ai sim vai servir para outros tipos de validações.

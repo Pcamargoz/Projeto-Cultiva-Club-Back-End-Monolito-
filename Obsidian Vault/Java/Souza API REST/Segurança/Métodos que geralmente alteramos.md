@@ -1,0 +1,1 @@
+no userdetails das entidades originais , geralmente quando a gente importa os métodos do userdetail a gente geralmente só mexe no get username , get password e na lista de roles.

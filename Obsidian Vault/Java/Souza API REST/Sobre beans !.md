@@ -1,0 +1,2 @@
+
+Todo método , toda classe que o spring por si só faz todo o trabalho por trás das cortinas aonde ele injeta as dependências , faz todo o escaneamento do bean para que o spring funcione adequadamente !!!

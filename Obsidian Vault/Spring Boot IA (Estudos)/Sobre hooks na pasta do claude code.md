@@ -1,0 +1,1 @@
+conseguimos colocar HOOKS na pasta do claude code para que quando ele for estruturar nosso projeto os hooks possam impedir ele de que ele faça alguma coisa que saia fora do seu padrão dentro do projeto. 

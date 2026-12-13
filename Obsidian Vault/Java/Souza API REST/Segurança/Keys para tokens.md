@@ -1,0 +1,1 @@
+Keys na qual e usado para buildar/assinar os tokens , aonde a gente gera uma key própria porem tem que ser uma key forte com caracteres números e tudo mais para que a gente possa aplicar dentro das validações do tokens aonde a gente precisa verificar se o token que a gente buildo para aquele username ou usuário como preferir foi assinado/gerado com a nossa chave.

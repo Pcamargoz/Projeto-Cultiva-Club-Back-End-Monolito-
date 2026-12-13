@@ -1,0 +1,1 @@
+Uma comunicação entre micro serviços ela pode ser feita de diversas formas , desde brokers , comunicação rest , e também arquitetura orientada a eventos.

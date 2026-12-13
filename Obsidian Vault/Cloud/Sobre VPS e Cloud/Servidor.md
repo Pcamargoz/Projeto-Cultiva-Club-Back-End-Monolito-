@@ -1,0 +1,1 @@
+(Computador / maquina) aonde serve para que tudo que a gente precisa hospedar ou guardar possa ser armazenado. 

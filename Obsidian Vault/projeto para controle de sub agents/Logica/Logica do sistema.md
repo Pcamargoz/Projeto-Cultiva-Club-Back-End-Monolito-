@@ -1,0 +1,2 @@
+
+Vamos criar um sistema web ou desktop aonde vamos iniciar chats , cli , e terminais do claude code aonde vamos ter o controle desses agents dentro desse sistema que estamos estruturando ! Seja controle de agents ou subagents que iniciamos atraves do claude code ! Com isso a cada arquivo dentro dessa pasta aqui esta com o design bem estruturado para que a gente tenha controle do nossos subagents ou agents do claude code ! Quero fiel ao que esta nas imagens desses documentos e quero que siga tudo !

@@ -1,0 +1,1 @@
+Dependências aonde a gente adiciona na nossa aplicação para que gere uma documentação da nossa api , aonde ele mostra todos nossos gets , posts e tudo mais !

@@ -1,0 +1,1 @@
+Para que no log do gateway a gente consiga configurar e dizer exatamente o que queremos que mostre lá , normalmente como de costume e feito um pacote chamado config para que a gente possa parametrizar adequadamente o loggerfilter para que no log do gateway sai exatamente o que queremos. 

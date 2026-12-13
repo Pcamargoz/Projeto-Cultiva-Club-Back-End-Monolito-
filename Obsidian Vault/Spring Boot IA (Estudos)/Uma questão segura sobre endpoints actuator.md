@@ -1,0 +1,2 @@
+Atualmente existe uma função que a gente consegue colocar em nosso yaml , que por si so impede que qualquer pessoa pode acessar fazendo com que somente pessoas autorizadas acessem ! 
+![[Pasted image 20260829121615.png]]

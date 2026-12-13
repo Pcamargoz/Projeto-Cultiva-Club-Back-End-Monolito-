@@ -1,0 +1,1 @@
+Quando criamos uma classe que vai cuidar da ROUTE configuration de um gateway la conseguimos criar um bean para configurar o headers para que o gateway consiga normalmente encaminhar toda a demanda de chamadas para o eureka server para que o controle de cargas possa ser feito.

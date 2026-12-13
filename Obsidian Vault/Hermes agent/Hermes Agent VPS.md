@@ -1,0 +1,1 @@
+Vamos controlar ela pelo dashboard que e oferecido pela hostiger aonde vamos controlar ela pelo dashboard ! Aonde la vamos conseguir trabalhar com kanban e conseguir que ela monitore minhas aplicações e tudo mais !

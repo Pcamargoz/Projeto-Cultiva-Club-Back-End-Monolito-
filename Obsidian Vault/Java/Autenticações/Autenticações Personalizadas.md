@@ -1,0 +1,3 @@
+Sobre autenticações personalizadas a gente cria elas para que as autenticações que a gente receber a gente possa encaixar dentro dessa autenticação personalizada para que a gente consiga gravar na base do nosso sistema ou seja dentro do nosso banco de dados ! Exemplo , Estamos pegando uma autenticação do google > passando ela para autenticação personalizada depois que essa autenticação ela e realizada com sucesso , passamos para o modelo da nossa autenticação personalizada para dai sim registrarmos dentro do nosso sistema. E quando eu digo (Passando par autenticação personalizada) a gente esta dizendo desde setar o e-mail ate mesmo a senha e codifica-la ela dentro do nosso sistema. 
+
+Depois de criar aqui vamos para [[AutenticatorSucessHandle]]

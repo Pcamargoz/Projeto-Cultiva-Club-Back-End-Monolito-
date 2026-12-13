@@ -1,0 +1,1 @@
+A anotação de @Transiant dentro do model que estamos estruturando , diz para o JPA ignorar aquele objeto dessa entidade referente ao banco. 

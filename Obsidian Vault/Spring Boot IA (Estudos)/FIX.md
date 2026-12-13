@@ -1,0 +1,7 @@
+[[Dicas sobre como parametrizar a pasta do claude]]
+[[Sobre hooks na pasta do claude code]]
+[[Spring Boot IA (Estudos)/Sobre DTOS response e request !]]
+[[Uma questão segura sobre endpoints actuator]]
+[[Sobre os services e anotações transitional]]
+[[Sobre preauthorize nos controllers]]
+[[A importância sobre hashcode e equals nas entidades]]

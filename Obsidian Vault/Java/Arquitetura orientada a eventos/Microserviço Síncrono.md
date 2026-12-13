@@ -1,0 +1,3 @@
+Por mais que um projeto pode ser um microserviço ele ainda pode ser um monolito fantasma aonde ele pode ser um projeto com uma arquitetura de microserviços aonde eles se comunicam via http rest (Requisições). Porém se a arquitetura estiver desse jeito , o projeto ainda continua acoplado sendo assim , um dependendo do outro e ainda continua naquele raciocinio de (Se um cair eu caio).
+
+Aonde podemos ver o exemplo no diagrama desenhado : [[Ideia das arquiteturas]]

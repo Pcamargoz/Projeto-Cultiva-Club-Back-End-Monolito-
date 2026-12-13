@@ -1,0 +1,1 @@
+Usado dentro da entidade de roles aonde a gente ao importar métodos a gente consegue tratar uma role que nein um objeto/entidade para que tudo possa funcionar corretamente e a gente possa associar a entidade de roles nas outras entidades. 

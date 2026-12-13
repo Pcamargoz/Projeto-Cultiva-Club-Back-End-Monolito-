@@ -1,0 +1,1 @@
+O repositório a gente sempre vai ter que enxergar ele na branch MAIN por enquanto.

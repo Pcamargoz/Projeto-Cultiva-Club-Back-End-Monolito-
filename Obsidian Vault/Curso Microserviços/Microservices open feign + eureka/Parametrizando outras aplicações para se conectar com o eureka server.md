@@ -1,0 +1,6 @@
+A gente teve que parametrizar todas as nossas aplicações para que na dependência delas a gente certifique-se que vai ter spring cloud e as dependências necessárias para que seja feito o uso correto. Porém o EUREKA SERVER (Aplicação spring boot que vai ser feita para que seja usado como eureka server para que a gente possa conectar nossas aplicações para que a gente consiga fazer um controle de balanceamento futuro).
+Na aplicação que usamos para servir de eureka server a gente tem que parametrizar todas as outras aplicações e certificar - se elas estão configuradas adequadamente para receber toda essa aplicação aonde a dependência delas deve ser EUREKA CLIENT (Client eureka que vai se conectar no server !) e claro também com toda a parametrização para receber o spring cloud !
+
+Lembrando também que sempre que a aplicação estiver rodando em duas portas como e permitido no INTELIJ no eureka server também e expostos a aplicação e quais portas ela esta hospedando , porém na mesma linha da aplicação para que não gere duplicidade. 
+
+![[Pasted image 20260819212113.png]]

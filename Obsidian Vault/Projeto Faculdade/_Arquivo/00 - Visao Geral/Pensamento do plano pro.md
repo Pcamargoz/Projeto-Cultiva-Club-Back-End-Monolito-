@@ -1,0 +1,1 @@
+O planejamento para o plano pro e que quando a pessoa e cadastrada dentro do site ela ja automaticamente recebe a role de USUARIO e quando ela passa a ser um pro ela recebe o USUARIOPRO para que ela consiga ter acesso a mais coisas.

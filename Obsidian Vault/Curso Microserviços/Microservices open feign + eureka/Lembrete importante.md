@@ -1,0 +1,1 @@
+Aonde a conexão com eureka servira apenas para controle de cargas e não comunicação como e feita de ponta a ponta com o rest template ou openfeign que serve para que a gente possa ter ação partindo de diferentes aplicações ! 

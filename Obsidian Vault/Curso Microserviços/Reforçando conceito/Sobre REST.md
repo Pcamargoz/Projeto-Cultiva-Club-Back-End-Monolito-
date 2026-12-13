@@ -1,0 +1,1 @@
+Arquitetura de sistemas aonde trabalha com o tipo de resposta com métodos HTTPS aonde permite diversos formatos de arquivos como pdf , json , csv entre outros que facilita o REUSO do motor ou melhor se dizendo , api aonde e de fácil integração com outros sistemas por conta da sua arquitetura rest que permite também diversas linguagens de programação na arquitetura REST.

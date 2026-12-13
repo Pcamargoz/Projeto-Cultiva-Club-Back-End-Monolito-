@@ -1,0 +1,16 @@
+ADMIN_USERNAME
+*
+Pcamargoz
+
+
+ADMIN_PASSWORD
+*
+8clIOteETpKWUQcJL8PqrvlgkTkv67cV
+
+
+
+Oxylabs AI Studio API Key
+
+${PENDING_OXYLABS_API_KEY}
+
+Oxylabs AI Studio API key for web browsing capabilities

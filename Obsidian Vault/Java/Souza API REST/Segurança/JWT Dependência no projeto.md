@@ -1,0 +1,1 @@
+A dependência do jwt faz com que a gente configure internamente dentro do projeto a expiração dos tokens , a key que vai ser usado como assinatura dentro do projeto e tudo mais , tudo isso dentro do properties.

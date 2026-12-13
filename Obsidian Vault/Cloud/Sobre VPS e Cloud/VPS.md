@@ -1,0 +1,1 @@
+Um hotel de maquinas aonde e um se torna um servidor GRANDE aonde cada maquina e única com seus próprios requisitos tornando o vps mais grande ainda. 

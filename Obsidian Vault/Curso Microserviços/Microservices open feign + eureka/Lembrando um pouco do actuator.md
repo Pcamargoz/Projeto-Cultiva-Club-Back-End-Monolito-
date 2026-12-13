@@ -1,0 +1,1 @@
+Lembrando que ao adicionar a dependência do actuator dentro da nossa aplicação ele já libera para a gente URLs da aplicação para que a gente acesse o health e os demais url para tomar conta da aplicação , aonde a gente controla a exposição dessas URLs dentro do yaml também.

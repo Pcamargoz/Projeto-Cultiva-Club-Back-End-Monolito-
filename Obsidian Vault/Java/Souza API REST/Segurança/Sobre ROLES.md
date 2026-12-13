@@ -1,0 +1,1 @@
+As roles nos temos que tratar ela como uma entidade mesmo , aonde criamos a classe para tratar as roles , repository e tudo mais aonde a gente vai associando a classe das roles nas outras entidades.

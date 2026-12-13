@@ -1,0 +1,2 @@
+Classe aonde a gente trabalha com as autenticações recebidas dentro do nosso sistema para que a gente possa trabalhar com elas passando para o escopo da nossa autenticação personalizada.
+Que no momento pode ser algo digitado por nos mesmos e a gente faz a extração dessas informações ou ate mesmo da autenticação oauth2 do google.

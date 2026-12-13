@@ -1,0 +1,1 @@
+Os listeners com microserviços orientado a evento são bem usados por conta da questão que a api precisa consumir seus respectivos serviços para que o fluxo ocorra bem , aonde o listener serve para escutar uma fila para que a api consiga consumir adequadamente esse tipo de serviço.

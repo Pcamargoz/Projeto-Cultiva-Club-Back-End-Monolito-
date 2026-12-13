@@ -1,0 +1,1 @@
+Ao adicionar o EUREKA na aplicação a gente consegue controlar os status e aonde no exemplo que estamos usando ao adicionar a dependência e ativar o eureka no startup da aplicação conseguimos verificar o spring eurka que vai ser gerado para a gente no navegador com a url e também o eureka da aplicação. 

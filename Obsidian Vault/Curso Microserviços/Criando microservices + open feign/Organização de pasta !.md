@@ -1,0 +1,1 @@
+Sempre que possível fazer o controle adequado de controllers separados , services separados e tudo mais para que não fique algo muito bagunçado no código. 

@@ -1,0 +1,3 @@
+Aonde para realizar testes sobre a importância da gente saber em qual service esta acontecendo N evento , descobrimos a funcionalidade de rodar 2 startup com a vm options dentro do intelij ![[Pasted image 20260811193532.png]]
+
+![[Pasted image 20260811193559.png]]Estamos falando sobre a importância de expor qual porta esta rodando certo serviço aonde estamos expondo isso através da variável enviroment. 

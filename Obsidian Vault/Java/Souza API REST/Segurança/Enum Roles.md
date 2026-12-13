@@ -1,0 +1,1 @@
+Por mais que as roles sejam tratadas como objetos elas ainda sim são feitas enums delas para que seja referenciado de uma forma mais fácil.
